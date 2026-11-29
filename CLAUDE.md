@@ -91,6 +91,7 @@ Lire le document concerné avant de répondre sur son domaine. Après chaque éc
 | [connaissances/03_TERRAIN_UADB.md](connaissances/03_TERRAIN_UADB.md) | UADB, CRI, Pôle FOAD : informations documentées, sources, éléments à confirmer, acteurs. |
 | [connaissances/04_DONNEES_RECHERCHE.md](connaissances/04_DONNEES_RECHERCHE.md) | Registre des données : sources potentielles, données collectées, traitements, anonymisation. |
 | [connaissances/05_JOURNAL_DECISIONS.md](connaissances/05_JOURNAL_DECISIONS.md) | Décisions scientifiques prises par le chercheur et décisions en attente. |
+| [connaissances/06_AUDIT_SUJET.md](connaissances/06_AUDIT_SUJET.md) | Mission 1 : audit scientifique du sujet (29/11/2026). |
 
 Règles de tenue :
 - Chaque information porte l'une des étiquettes de la section 18 : FAIT ÉTABLI, RÉSULTAT EMPIRIQUE, INTERPRÉTATION, HYPOTHÈSE, PROPOSITION MÉTHODOLOGIQUE, INFORMATION À CONFIRMER.

@@ -19,7 +19,7 @@
 
 **Incohérences à trancher avec le chercheur :**
 1. Le document maître indique « Institution de recherche : UADB ». D'après la page de garde, le mémoire est soutenu à l'**UNCHK** ; l'UADB est le **terrain**. À reformuler (décision en attente DA-04).
-2. Le document maître écrit « Université Numérique Cheikh Amadou Kane ». Le nom à vérifier sur les documents officiels de l'université est « Cheikh Hamidou Kane ».
+2. Le document maître écrit « Université Numérique Cheikh Amadou Kane ». FAIT ÉTABLI : le nom officiel est **Université numérique Cheikh Hamidou Kane** (UN-CHK), créée en 2013, anciennement Université virtuelle du Sénégal (source : rapport ALIVE, B-001). À corriger dans le document maître.
 3. La fiche de sujet déposée annonce déjà la DBR et cinq livrables (modèle validé, référentiel de compétences, guide méthodologique, charte d'usage responsable, outil d'évaluation de la maturité). Le document maître les traite comme des résultats *potentiels*. Voir [02_METHODOLOGIE.md](02_METHODOLOGIE.md).
 
 ## 2. L'UADB
@@ -30,6 +30,7 @@
 | Effectifs et offre | 9 859 étudiants, 32 licences, 46 masters en 2024-2025 | Même cahier des charges, qui précise « à faire confirmer par le CRI avant publication » | INFORMATION À CONFIRMER : ne pas citer sans source officielle |
 | Offre de formation | Référentiel SIDEL : 113 formations, 142 maquettes, environ 2 000 matières extraites | `_dashboard-etude/01_cartographie.md` (C3) ; `S1_registre_classes/RAPPORT_CROISEMENT.md` (18/11/2026) | FAIT DOCUMENTÉ (relevé interne) |
 | Fiches de diplômes | Rangées par composante (ECOMIJ, ISFAR, SATIC, SDD) | `SIDEL/Fiches_diplomes_UAD/` | FAIT DOCUMENTÉ |
+| IA générative chez les enseignants de l'UADB | Taux de conversion jusqu'à l'usage pédagogique : 11,1 % chez les titulaires (UCAD 30,4 %, UGB 37,5 %, UNCHK 64,3 %) ; l'UADB concentre 38,5 % des permanents qui ne connaissent pas l'IA générative | Rapport ALIVE-UNCHK 2026, synthèse (B-001) | FAIT ÉTABLI (source publiée), mais **effectif UADB inconnu** : vérifier dans le rapport complet avant usage |
 
 ## 3. Le Pôle FOAD du CRI
 
